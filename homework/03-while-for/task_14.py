@@ -47,3 +47,22 @@
 #     Среднее: 7.00
 
 # Решение
+
+n = int(input("Число показаний: "))
+
+first = int(input("Показание, °C: "))
+min_temp = first
+total = first
+
+count = 1
+while count < n:
+    temp = int(input("Показание, °C: "))
+    if temp < min_temp:
+        min_temp = temp
+    total += temp
+    count += 1
+
+average = total / n
+print(f"Минимум: {min_temp}")
+print(f"Среднее: {average:.2f}")
+

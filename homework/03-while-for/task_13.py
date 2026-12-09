@@ -33,3 +33,13 @@
 #     10! = 3628800
 
 # Решение
+
+n = int(input("Число n: "))
+factorial = 1
+i = 1
+
+while i <= n:
+    factorial *= i
+    i += 1
+
+print(f"{n}! = {factorial}")

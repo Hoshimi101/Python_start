@@ -33,3 +33,14 @@
 #   Сумма чётных: 0
 
 # Решение
+
+n = int(input())
+even_sum = 0
+
+for _ in range(n):
+    amount = int(input())
+    if amount % 2 == 0:
+        even_sum += amount
+
+print(f"Сумма чётных: {even_sum}")
+

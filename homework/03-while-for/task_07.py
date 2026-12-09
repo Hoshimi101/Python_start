@@ -40,11 +40,15 @@
 #     Количество: 3
 
 # Решение: исправьте программу ниже
+
 total = 0
 count = 0
-number = int(input("Число (0 — конец): "))
-while number != 0
-    total += number
-    count =+ 1
-print("Сумма:", total)
-print("Количество:", count)
+
+num = int(input("Число (0 - конец): "))
+while num != 0:
+    total += num
+    count += 1
+    num = int(input("Число (0 - конец): "))
+
+print(f"Сумма: {total}")
+print(f"Количество: {count}")

@@ -34,3 +34,17 @@
 #     Не совершенное
 
 # Решение
+
+n = int(input("Натуральное число: "))
+divisors_sum = 0
+d = 1
+
+while d < n:
+    if n % d == 0:
+        divisors_sum += d
+    d += 1
+
+if divisors_sum == n:
+    print("Совершенное")
+else:
+    print("Не совершенное")

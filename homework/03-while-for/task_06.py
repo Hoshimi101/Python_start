@@ -46,3 +46,18 @@
 #     Средний балл: 4.50
 
 # Решение
+
+total_score = 0
+count = 0
+
+grade = int(input("Оценка (0 - конец): "))
+while grade != 0:
+    total_score += grade
+    count += 1
+    grade = int(input("Оценка (0 - конец): "))
+
+if count > 0:
+    average = total_score / count
+    print(f"Средний балл: {average:.2f}")
+else:
+    print("Оценок нет")

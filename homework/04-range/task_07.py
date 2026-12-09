@@ -32,3 +32,14 @@
 #   Всего: 8 км
 
 # Решение
+
+a = int(input())
+d = int(input())
+n = int(input())
+
+total = 0
+for dist in range(a, a + n * d, d):
+    total += dist
+
+print(f"Всего: {total} км")
+

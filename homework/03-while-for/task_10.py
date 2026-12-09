@@ -35,3 +35,13 @@
 #     Итого: 999 руб.
 
 # Решение
+
+n = int(input("Число покупок: "))
+total = 0
+
+while n > 0:
+    price = int(input("Цена покупки, руб.: "))
+    total += price
+    n -= 1
+
+print(f"Итого: {total} руб.")

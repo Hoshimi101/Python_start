@@ -30,3 +30,12 @@
 #   Итого в 1 раз
 
 # Решение
+
+n = int(input())
+result = 1
+
+for _ in range(n):
+    k = int(input())
+    result *= k
+
+print(f"Итого в {result} раз")

@@ -48,3 +48,19 @@
 #     Попытки закончились
 
 # Решение
+
+secret = 37
+attempt = 1
+
+while attempt <= 5:
+    guess = int(input("Ваша догадка: "))
+    if guess < secret:
+        print("Больше")
+    elif guess > secret:
+        print("Меньше")
+    else:
+        print(f"Угадано с попытки {attempt}")
+        break
+    attempt += 1
+else:
+    print("Попытки закончились")

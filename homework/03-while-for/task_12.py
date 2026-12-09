@@ -28,3 +28,18 @@
 #     Слов: 0
 
 # Решение
+
+phrase = input("Фраза: ")
+
+if phrase == "":
+    words = 0
+else:
+    spaces = 0
+    i = 0
+    while i < len(phrase):
+        if phrase[i] == " ":
+            spaces += 1
+        i += 1
+    words = spaces + 1
+
+print(f"Слов: {words}")

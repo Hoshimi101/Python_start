@@ -27,8 +27,13 @@
 #     Сумма квадратов: 385
 
 # Решение: исправьте программу ниже
-n = input("Число n: ")
-for number in range(1, n):
-    total = 0
+
+n = int(input("Число n: "))
+total = 0
+number = 1
+
+while number <= n:
     total += number * number
+    number += 1
+
 print("Сумма квадратов:", total)

@@ -27,3 +27,15 @@
 #     Дороже порога: 6
 
 # Решение
+
+prices = [120, 80, 450, 45, 990, 300]
+threshold = int(input("Порог цены, руб.: "))
+count = 0
+i = 0
+
+while i < len(prices):
+    if prices[i] > threshold:
+        count += 1
+    i += 1
+
+print(f"Дороже порога: {count}")
