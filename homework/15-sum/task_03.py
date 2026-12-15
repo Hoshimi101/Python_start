@@ -33,3 +33,13 @@
 #   Баланс: 250
 
 # Решение
+
+initial_balance = int(input())
+n = int(input())
+
+operations = []
+for _ in range(n):
+    operations.append(int(input()))
+
+final_balance = sum(operations, initial_balance)
+print(f"Баланс: {final_balance}")

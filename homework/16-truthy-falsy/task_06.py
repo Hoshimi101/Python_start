@@ -33,3 +33,13 @@
 #   Закончилось позиций: 0
 
 # Решение
+
+n = int(input())
+out_of_stock = 0
+
+for _ in range(n):
+    amount = int(input())
+    if not amount:
+        out_of_stock += 1
+
+print(f"Закончилось позиций: {out_of_stock}")

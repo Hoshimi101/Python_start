@@ -47,3 +47,16 @@
 #   Доставок нет
 
 # Решение
+
+n = int(input())
+
+if n == 0:
+    print("Доставок нет")
+else:
+    is_overdue = []
+    for _ in range(n):
+        delay = int(input())
+        is_overdue.append(delay > 0)
+
+    percent = sum(is_overdue) / n * 100
+    print(f"Просрочено: {percent:.2f}%")
