@@ -26,3 +26,9 @@
 #   ['Орлов', 'Серова', 'Ким']
 
 # Решение
+
+patients = ["Орлов", "Серова", "Ким", "Попов"]
+canceled = input()
+
+patients.remove(canceled)
+print(patients)

@@ -26,3 +26,8 @@
 #   Призёры: XYZ
 
 # Решение
+
+results = input()
+podium = slice(3)
+
+print(f"Призёры: {results[podium]}")

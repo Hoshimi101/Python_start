@@ -32,3 +32,19 @@
 #   Заказов нет
 
 # Решение
+
+n = int(input())
+
+if n == 0:
+    print("Заказов нет")
+else:
+    paid_statuses = []
+    for _ in range(n):
+        status = input()
+        paid_statuses.append(status == "да")
+
+    if all(paid_statuses):
+        print("Все оплачены")
+    else:
+        print("Есть неоплаченные")
+

@@ -26,3 +26,11 @@
 #   29.02.2024
 
 # Решение
+
+date_str = input()
+
+YEAR = slice(0, 4)
+MONTH = slice(4, 6)
+DAY = slice(6, 8)
+
+print(f"{date_str[DAY]}.{date_str[MONTH]}.{date_str[YEAR]}")

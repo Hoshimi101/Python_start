@@ -32,3 +32,10 @@
 #   3: 5
 
 # Решение
+
+readings = []
+for _ in range(4):
+    readings.append(int(input()))
+
+for i in range(len(readings)):
+    print(f"{i}: {readings[i]}")

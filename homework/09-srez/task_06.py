@@ -29,3 +29,11 @@
 #   С конца:
 
 # Решение
+
+workouts = input()
+
+EVERY_SECOND = slice(None, None, 2)
+REVERSED = slice(None, None, -1)
+
+print(f"Через день: {workouts[EVERY_SECOND]}")
+print(f"С конца: {workouts[REVERSED]}")

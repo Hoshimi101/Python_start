@@ -35,3 +35,18 @@
 #   Пустых позиций нет
 
 # Решение
+
+n = int(input())
+stocks = []
+for _ in range(n):
+    stocks.append(int(input()))
+
+has_empty = False
+for position, count in enumerate(stocks, start=1):
+    if count == 0:
+        print(position)
+        has_empty = True
+
+if not has_empty:
+    print("Пустых позиций нет")
+

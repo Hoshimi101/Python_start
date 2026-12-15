@@ -32,3 +32,12 @@
 #   []
 
 # Решение
+
+n = int(input())
+readings = []
+for _ in range(n):
+    readings.append(int(input()))
+
+readings.sort()
+print(readings)
+
